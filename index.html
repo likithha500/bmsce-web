@@ -1,67 +1,34 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Discover excellence at BMSCE (B.M.S. College of Engineering). Exploring engineering education through innovation, global standards, and campus life.">
-    <title>BMSCE | Excellence in Engineering</title>
-
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&display=swap"
-        rel="stylesheet">
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="src/styles/variables.css">
-    <link rel="stylesheet" href="src/styles/base.css">
-    <link rel="stylesheet" href="src/styles/layout.css">
-    <link rel="stylesheet" href="src/styles/utilities.css">
-    <link rel="stylesheet" href="src/components/navbar/navbar.css">
-
-    <!-- Libs (Local Fallback or CDN for now) -->
-    <!-- <script src="libs/gsap.min.js"></script> -->
-    <!-- <script src="libs/lenis.min.js"></script> -->
-    <!-- <script src="libs/three.min.js"></script> -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://unpkg.com/lenis@1.1.2/dist/lenis.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-</head>
-
 <body>
-    <header id="header">
-        <!-- Navbar component will be loaded here or included directly -->
-        <div id="navbar-root"></div>
-    </header>
 
-    <main id="main-content">
-        <section id="hero" class="section hero-section">
-            <div class="container hero-container">
-                <div class="hero-content">
-                    <h1 class="hero-title">Shaping the Future <br><span class="gradient-text">Since 1946.</span></h1>
-                    <p class="hero-subtitle">Empowering the next generation of engineers with innovation and global
-                        standards.</p>
-                    <div class="hero-actions">
-                        <button class="btn btn-primary">Explore Programs</button>
-                        <button class="btn btn-outline">Campus Tour</button>
-                    </div>
-                </div>
+    <!-- ✅ Navbar will be injected here -->
+    <div id="navbar-root"></div>
+
+    <!-- Your main content -->
+    <main>
+        <!-- Example Hero Section -->
+        <section class="hero-section">
+            <h1 class="hero-title">Welcome to BMSIT</h1>
+            <p class="hero-subtitle">Innovate. Learn. Lead.</p>
+            <div class="hero-actions">
+                <button>Explore</button>
             </div>
-            <!-- Glass background element -->
+
+            <!-- Decorative elements -->
             <div class="glass-orb orb-1"></div>
             <div class="glass-orb orb-2"></div>
         </section>
-
-        <!-- Sections for other components -->
-        <section id="academics" class="section"></section>
-        <section id="placement" class="section"></section>
-        <section id="campus" class="section"></section>
-        <section id="contact" class="section"></section>
     </main>
 
-    <script src="src/scripts/main.js" type="module"></script>
-</body>
+    <!-- GSAP (must come first) -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 
-</html>
+    <!-- OPTIONAL but REQUIRED for your code -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+    <!-- Lenis (you are using it, so include it) -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+
+    <!-- Your scripts -->
+    <script type="module" src="./src/scripts/main.js"></script>
+
+</body>
